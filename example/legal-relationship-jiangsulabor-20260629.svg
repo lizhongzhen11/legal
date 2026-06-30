@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1378.513 969.8000000000002" width="1378.513" height="969.8000000000002" style="--bg:#ffffff;--fg:#1f2328;--line:#d1d9e0;--accent:#0969da;--muted:#59636e;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="" data-label="劳动者方">
+  <rect x="45.154749999999964" y="193.2" width="148.05" height="147.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="45.154749999999964" y="193.2" width="148.05" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="57.154749999999964" y="207.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">劳动者方</text>
+</g>
+<g class="subgraph" data-id="" data-label="劳动者方">
+  <rect x="221.20474999999996" y="40" width="245.04749999999999" height="300.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="221.20474999999996" y="40" width="245.04749999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="233.20474999999996" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">劳动者方</text>
+</g>
+<g class="subgraph" data-id="" data-label="劳动者方">
+  <rect x="169.41525000000001" y="400.8" width="217.70399999999998" height="147.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="169.41525000000001" y="400.8" width="217.70399999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="181.41525000000001" y="414.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">劳动者方</text>
+</g>
+<g class="subgraph" data-id="" data-label="劳动者方">
+  <rect x="40" y="608.4000000000001" width="482.83299999999997" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="608.4000000000001" width="482.83299999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="622.4000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">劳动者方</text>
+</g>
+<g class="subgraph" data-id="" data-label="劳动者方">
+  <rect x="525.5633333333333" y="799.1000000000001" width="604.357" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="525.5633333333333" y="799.1000000000001" width="604.357" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="537.5633333333333" y="813.1000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">劳动者方</text>
+</g>
+<g class="subgraph" data-id="" data-label="劳动者方">
+  <rect x="550.833" y="625.3000000000002" width="787.6799999999998" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="550.833" y="625.3000000000002" width="787.6799999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="562.833" y="639.3000000000002" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">劳动者方</text>
+</g>
+<polyline class="edge" data-from="B" data-to="C" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="合伙/实际控制" points="141.80083333333332,114.7 141.80083333333332,126.7 111.07499999999999,126.7 111.07499999999999,231" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="119.17974999999996,324.8 119.17974999999996,384.8 278.26725,384.8 278.26725,444.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="384.81724999999994,154.7 384.81724999999994,384.8 278.26725,384.8 278.26725,444.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="278.26725,532.4 278.26725,596.625 115.1365,596.625 115.1365,660.8500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="278.26725,532.4 278.26725,596.625 275.11799999999994,596.625 275.11799999999994,660.8500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="278.26725,532.4 278.26725,596.625 441.39799999999997,596.625 441.39799999999997,660.8500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="E" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="115.1365,731.5500000000002 115.1365,787.3250000000002 824.7778333333332,787.3250000000002 824.7778333333332,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="E" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="115.1365,731.5500000000002 115.1365,787.3250000000002 626.2643333333333,787.3250000000002 626.2643333333333,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="E" data-to="J" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="115.1365,731.5500000000002 115.1365,787.3250000000002 1026.2553333333333,787.3250000000002 1026.2553333333333,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="K" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="850.4179999999999,714.6500000000001 850.4179999999999,778.8750000000001 824.7778333333332,778.8750000000001 824.7778333333332,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="L" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1038.9279999999999,714.6500000000001 1038.9279999999999,778.8750000000001 824.7778333333332,778.8750000000001 824.7778333333332,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="M" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="654.4979999999999,714.6500000000001 654.4979999999998,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="N" data-to="J" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1234.848,714.6500000000001 1234.848,781.1000000000001 1055.4769999999999,781.1000000000001 1055.4769999999999,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="B" data-to="C" data-label="合伙/实际控制">
+  <rect x="65.07499999999999" y="157.7" width="91.9" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="111.02499999999999" y="172.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">合伙/实际控制</text>
+</g>
+<g class="node" data-id="A" data-label="劳动者
+59周岁·男
+2020年入职
+月薪5000元" data-shape="rectangle">
+  <rect x="61.154749999999964" y="237.2" width="116.05" height="87.60000000000001" rx="0" ry="0" fill="#d4edda" stroke="#28a745" stroke-width="0.75" />
+  <text x="119.17974999999996" y="281" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="119.17974999999996" dy="-20.8">劳动者</tspan><tspan x="119.17974999999996" dy="16.900000000000002">59周岁·男</tspan><tspan x="119.17974999999996" dy="16.900000000000002">2020年入职</tspan><tspan x="119.17974999999996" dy="16.900000000000002">月薪5000元</tspan></text>
+</g>
+<g class="node" data-id="B" data-label="个体工商户
+登记经营者
+（已不管事）" data-shape="rectangle">
+  <rect x="319.38224999999994" y="84" width="130.87" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="384.81724999999994" y="119.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="384.81724999999994" dy="-12.350000000000001">个体工商户</tspan><tspan x="384.81724999999994" dy="16.900000000000002">登记经营者</tspan><tspan x="384.81724999999994" dy="16.900000000000002">（已不管事）</tspan></text>
+</g>
+<g class="node" data-id="C" data-label="实际负责人
+（登记经营者合伙人）" data-shape="rectangle">
+  <rect x="237.20474999999996" y="271" width="190.14999999999998" height="53.800000000000004" rx="0" ry="0" fill="#fff3cd" stroke="#ffc107" stroke-width="0.75" />
+  <text x="332.2797499999999" y="297.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="332.2797499999999" dy="-3.9000000000000012">实际负责人</tspan><tspan x="332.2797499999999" dy="16.900000000000002">（登记经营者合伙人）</tspan></text>
+</g>
+<g class="node" data-id="D" data-label="事实劳动关系
+（无书面合同）
+劳社部发〔2005〕12号
+三要素认定" data-shape="rectangle">
+  <rect x="185.41525000000001" y="444.8" width="185.70399999999998" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="278.26725" y="488.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="278.26725" dy="-20.8">事实劳动关系</tspan><tspan x="278.26725" dy="16.900000000000002">（无书面合同）</tspan><tspan x="278.26725" dy="16.900000000000002">劳社部发〔2005〕12号</tspan><tspan x="278.26725" dy="16.900000000000002">三要素认定</tspan></text>
+</g>
+<g class="node" data-id="E" data-label="2026年2月
+微信辞退
+⚠ 医疗期内" data-shape="rectangle">
+  <rect x="56" y="660.8500000000001" width="118.273" height="70.7" rx="0" ry="0" fill="#f8d7da" stroke="#dc3545" stroke-width="0.75" />
+  <text x="115.1365" y="696.2000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="115.1365" dy="-12.350000000000001">2026年2月</tspan><tspan x="115.1365" dy="16.900000000000002">微信辞退</tspan><tspan x="115.1365" dy="16.900000000000002">⚠ 医疗期内</tspan></text>
+</g>
+<g class="node" data-id="F" data-label="未缴社保
+劳动者自行缴纳
+灵活就业" data-shape="rectangle">
+  <rect x="202.27299999999997" y="660.8500000000001" width="145.69" height="70.7" rx="0" ry="0" fill="#f8d7da" stroke="#dc3545" stroke-width="0.75" />
+  <text x="275.11799999999994" y="696.2000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="275.11799999999994" dy="-12.350000000000001">未缴社保</tspan><tspan x="275.11799999999994" dy="16.900000000000002">劳动者自行缴纳</tspan><tspan x="275.11799999999994" dy="16.900000000000002">灵活就业</tspan></text>
+</g>
+<g class="node" data-id="G" data-label="未签劳动合同
+2020年至今" data-shape="rectangle">
+  <rect x="375.96299999999997" y="660.8500000000001" width="130.87" height="53.800000000000004" rx="0" ry="0" fill="#fff3cd" stroke="#ffc107" stroke-width="0.75" />
+  <text x="441.39799999999997" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="441.39799999999997" dy="-3.9000000000000012">未签劳动合同</tspan><tspan x="441.39799999999997" dy="16.900000000000002">2020年至今</tspan></text>
+</g>
+<g class="node" data-id="H" data-label="① 违法解除赔偿金2N
+≈60,000元
+（6年×5000×2）" data-shape="rectangle">
+  <rect x="738.9653333333332" y="843.1000000000001" width="171.62499999999997" height="70.7" rx="0" ry="0" fill="#d1ecf1" stroke="#17a2b8" stroke-width="0.75" />
+  <text x="824.7778333333332" y="878.4500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="824.7778333333332" dy="-12.350000000000001">① 违法解除赔偿金2N</tspan><tspan x="824.7778333333332" dy="16.900000000000002">≈60,000元</tspan><tspan x="824.7778333333332" dy="16.900000000000002">（6年×5000×2）</tspan></text>
+</g>
+<g class="node" data-id="I" data-label="② 医疗期工资
+不低于最低工资80%" data-shape="rectangle">
+  <rect x="541.5633333333333" y="843.1000000000001" width="169.402" height="53.800000000000004" rx="0" ry="0" fill="#d1ecf1" stroke="#17a2b8" stroke-width="0.75" />
+  <text x="626.2643333333333" y="870.0000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="626.2643333333333" dy="-3.9000000000000012">② 医疗期工资</tspan><tspan x="626.2643333333333" dy="16.900000000000002">不低于最低工资80%</tspan></text>
+</g>
+<g class="node" data-id="J" data-label="③ 医疗补助费
+需劳动能力鉴定前提" data-shape="rectangle">
+  <rect x="938.5903333333332" y="843.1000000000001" width="175.32999999999998" height="53.800000000000004" rx="0" ry="0" fill="#d1ecf1" stroke="#17a2b8" stroke-width="0.75" />
+  <text x="1026.2553333333333" y="870.0000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1026.2553333333333" dy="-3.9000000000000012">③ 医疗补助费</tspan><tspan x="1026.2553333333333" dy="16.900000000000002">需劳动能力鉴定前提</tspan></text>
+</g>
+<g class="node" data-id="K" data-label="劳动合同法第42条
+医疗期保护" data-shape="rectangle">
+  <rect x="770.1629999999999" y="660.8500000000001" width="160.51" height="53.800000000000004" rx="0" ry="0" fill="#e8daef" stroke="#8e44ad" stroke-width="0.75" />
+  <text x="850.4179999999999" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="850.4179999999999" dy="-3.9000000000000012">劳动合同法第42条</tspan><tspan x="850.4179999999999" dy="16.900000000000002">医疗期保护</tspan></text>
+</g>
+<g class="node" data-id="L" data-label="劳动合同法第87条
+违法解除=2N" data-shape="rectangle">
+  <rect x="958.6729999999999" y="660.8500000000001" width="160.51" height="53.800000000000004" rx="0" ry="0" fill="#e8daef" stroke="#8e44ad" stroke-width="0.75" />
+  <text x="1038.9279999999999" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1038.9279999999999" dy="-3.9000000000000012">劳动合同法第87条</tspan><tspan x="1038.9279999999999" dy="16.900000000000002">违法解除=2N</tspan></text>
+</g>
+<g class="node" data-id="M" data-label="江苏省工资支付条例
+第27条+第32条" data-shape="rectangle">
+  <rect x="566.833" y="660.8500000000001" width="175.32999999999998" height="53.800000000000004" rx="0" ry="0" fill="#e8daef" stroke="#8e44ad" stroke-width="0.75" />
+  <text x="654.4979999999999" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="654.4979999999999" dy="-3.9000000000000012">江苏省工资支付条例</tspan><tspan x="654.4979999999999" dy="16.900000000000002">第27条+第32条</tspan></text>
+</g>
+<g class="node" data-id="N" data-label="江苏省劳动合同条例
+第34条 医疗补助费" data-shape="rectangle">
+  <rect x="1147.183" y="660.8500000000001" width="175.32999999999998" height="53.800000000000004" rx="0" ry="0" fill="#e8daef" stroke="#8e44ad" stroke-width="0.75" />
+  <text x="1234.848" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1234.848" dy="-3.9000000000000012">江苏省劳动合同条例</tspan><tspan x="1234.848" dy="16.900000000000002">第34条 医疗补助费</tspan></text>
+</g>
+</svg>

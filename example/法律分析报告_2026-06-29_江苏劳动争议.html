@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>法律分析报告 — 江苏个体工商户劳动争议案（2026-06-29）</title>
+<style>
+  :root {
+    --bg: #faf8f5;
+    --card-bg: #ffffff;
+    --text: #2c2416;
+    --text-sec: #5c5342;
+    --text-muted: #8c8270;
+    --line: #e0d8c8;
+    --accent: #1a56b8;
+    --red: #c0392b;
+    --orange: #d35400;
+    --yellow: #b8860b;
+    --green: #1e7e34;
+    --blue: #1a6e8e;
+    --purple: #6c3483;
+    --red-bg: #fdf0ed;
+    --orange-bg: #fef6f0;
+    --yellow-bg: #fffdf0;
+    --green-bg: #edf7f0;
+    --blue-bg: #edf5f8;
+    --purple-bg: #f5edf8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    font-size: 15px;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a1a1a;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+  }
+
+  h2 {
+    font-size: 21px;
+    font-weight: 700;
+    margin-top: 48px;
+    margin-bottom: 16px;
+    padding-left: 12px;
+    border-left: 4px solid var(--accent);
+    color: #1a1a1a;
+  }
+
+  h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-top: 32px;
+    margin-bottom: 12px;
+    color: #333;
+  }
+
+  h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #444;
+  }
+
+  p { margin-bottom: 10px; color: var(--text-sec); }
+
+  .review-note {
+    background: var(--blue-bg);
+    border: 1px solid #b8d4e0;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 32px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-sec);
+  }
+  .review-note strong { color: #1a6e8e; }
+
+  .summary-box {
+    background: var(--green-bg);
+    border: 1px solid #b8d4c0;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+
+  .risk-box {
+    background: var(--red-bg);
+    border: 1px solid #e8c8c0;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+
+  .warn-box {
+    background: var(--yellow-bg);
+    border: 1px solid #e8d8a0;
+    border-radius: 8px;
+    padding: 20px 24px;
+    margin: 20px 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 8px 12px;
+    text-align: left;
+    border: 1px solid var(--line);
+  }
+
+  th {
+    background: #f5f2ea;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-sec);
+  }
+
+  td { color: var(--text-sec); }
+
+  .tag {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-right: 4px;
+  }
+  .tag-red { background: #fde8e8; color: #c0392b; }
+  .tag-orange { background: #fef0e8; color: #d35400; }
+  .tag-yellow { background: #fef8e0; color: #b8860b; }
+  .tag-green { background: #e8f5e8; color: #1e7e34; }
+  .tag-blue { background: #e0f0f8; color: #1a6e8e; }
+  .tag-purple { background: #f0e8f5; color: #6c3483; }
+
+  .case-card {
+    background: var(--card-bg);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 12px 0;
+  }
+  .case-card h4 { margin-top: 0; color: var(--accent); }
+
+  .source-label {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  .calc {
+    background: #f8f6f0;
+    border-left: 3px solid var(--accent);
+    padding: 10px 16px;
+    margin: 12px 0;
+    font-family: 'SF Mono', 'Consolas', 'Courier New', monospace;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .diagram-container {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 24px;
+    margin: 20px 0;
+    text-align: center;
+    overflow-x: auto;
+  }
+
+  .diagram-container svg {
+    max-width: 100%;
+    height: auto;
+  }
+
+  hr {
+    border: none;
+    border-top: 1px solid var(--line);
+    margin: 32px 0;
+  }
+
+  ul, ol { margin: 10px 0 10px 24px; color: var(--text-sec); }
+  li { margin-bottom: 4px; }
+
+  .decision-tree {
+    background: #faf8f5;
+    border: 2px solid var(--accent);
+    border-radius: 12px;
+    padding: 24px 28px;
+    margin: 32px 0;
+  }
+  .decision-tree h3 { margin-top: 0; }
+
+  strong { color: #1a1a1a; }
+  .red { color: var(--red); }
+  .orange { color: var(--orange); }
+  .green { color: var(--green); }
+  .blue { color: var(--blue); }
+
+  /* Pagination separator */
+  .page-sep { border: none; border-top: 1px dashed var(--line); margin: 40px 0 32px; }
+
+  @media print {
+    html, body {
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    h1, h2, h3, h4, h5, h6,
+    section, article, div.chapter, div.section {
+      page-break-before: auto !important;
+      page-break-after: auto !important;
+      break-before: auto !important;
+      break-after: auto !important;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      page-break-after: avoid !important;
+      break-after: avoid !important;
+    }
+    table, img, svg, figure {
+      page-break-inside: avoid !important;
+      break-inside: avoid !important;
+    }
+    p { orphans: 3; widows: 3; }
+    body { max-width: 100%; padding: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<h1>⚖️ 法律分析报告</h1>
+<p style="font-size:18px;color:#1a1a1a;font-weight:600;">江苏个体工商户违法解除劳动合同劳动争议案</p>
+<p style="color:var(--text-muted);">报告日期：2026年6月29日 | 法域：中国大陆 · 江苏省 | 程序阶段：劳动仲裁申请</p>
+
+<!-- ============ 审查备注 ============ -->
+<div class="review-note">
+<strong>📋 审查备注</strong><br>
+<strong>来源：</strong>检索工具已验证（通过元典MCP检索了12部法规、13个类案；通过本地知识库检索了6个专题）<br>
+<strong>阅读范围：</strong>用户提供案情描述全文<br>
+<strong>需审查标记项：</strong>6处[需审查]（医疗补助费适用条件、实际经营者身份、劳动能力鉴定需求、昆山法院裁判趋势、江苏省最低工资标准、超龄用工新规影响）<br>
+<strong>时效性：</strong>已检索2026年6月最新动态，确认核心法规均为现行有效；《超龄劳动者基本权益保障暂行规定》将于2026年7月1日施行，已注明<br>
+<strong>依赖前需：</strong>请重点审查"医疗补助费"争议焦点——江苏以劳动能力鉴定为前提，本案尚未进行鉴定
+</div>
+
+<!-- ============ 一、案情摘要 ============ -->
+<h2>一、案情摘要</h2>
+
+<div class="summary-box">
+<h3>当事人</h3>
+<table>
+  <tr><th style="width:20%">项目</th><th>申请人（劳动者）</th><th>被申请人（用人单位）</th></tr>
+  <tr><td>主体</td><td>59周岁男性劳动者</td><td>个体工商户</td></tr>
+  <tr><td>入职时间</td><td>2020年</td><td>登记经营者已不管理</td></tr>
+  <tr><td>工龄</td><td>约6年（至2026年2月）</td><td>实际经营者为登记经营者合伙人</td></tr>
+  <tr><td>月工资</td><td>5,000元</td><td>未签订书面劳动合同</td></tr>
+  <tr><td>社保</td><td>单位未缴，自行缴纳灵活就业</td><td>未为劳动者缴纳社保</td></tr>
+  <tr><td>特殊情形</td><td>2026年1月确诊特殊疾病，住院手术</td><td>2026年2月通过微信辞退劳动者</td></tr>
+</table>
+
+<h3>仲裁请求</h3>
+<table>
+  <tr><th>序号</th><th>请求项目</th><th>预估金额</th><th>把握程度</th></tr>
+  <tr><td>①</td><td>违法解除劳动合同赔偿金（2N）</td><td><strong>约60,000元</strong></td><td><span class="tag tag-green">极高</span></td></tr>
+  <tr><td>②</td><td>医疗期工资（2026年1月至解除日）</td><td><strong>约3,000元</strong></td><td><span class="tag tag-green">极高</span></td></tr>
+  <tr><td>③</td><td>医疗补助费</td><td><strong>0 ~ 45,000元</strong></td><td><span class="tag tag-yellow">中等</span></td></tr>
+  <tr><td colspan="2"><strong>合计预测区间</strong></td><td colspan="2"><strong>63,000 ~ 93,000元</strong></td></tr>
+</table>
+
+<h3>核心事实时间线</h3>
+<ol>
+  <li><strong>2020年</strong> — 入职个体工商户，未签劳动合同，月薪5,000元 <span class="source-label">[用户提供]</span></li>
+  <li><strong>2026年1月</strong> — 检查出特殊疾病，住院手术，开始病休（医疗期起算）<span class="source-label">[用户提供] [需核实：诊断证明]</span></li>
+  <li><strong>2026年2月</strong> — 单位实际负责人通过<strong>微信</strong>辞退劳动者（处于医疗期内）<span class="source-label">[用户提供] [需核实：微信记录]</span></li>
+  <li><strong>2026年6月（当前）</strong> — 劳动者申请劳动仲裁 <span class="source-label">[用户提供]</span></li>
+  <li><strong>2027年2月前</strong> — 仲裁时效届满（解除后1年内）⚠️</li>
+</ol>
+</div>
+
+<!-- ============ 二、时间线图 ============ -->
+<h2>二、时间线图</h2>
+<div class="diagram-container">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120.492 167.60000000000002" width="100%" height="auto" style="max-width:1120px;--bg:#ffffff;--fg:#1f2328;--line:#d1d9e0;--accent:#0969da;--muted:#59636e;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead-tl" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="202.733,83.80000000000001 250.733,83.80000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-tl)" />
+<polyline class="edge" data-from="B" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="426.063,83.80000000000001 474.063,83.80000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-tl)" />
+<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="666.4359999999999,83.80000000000001 714.4359999999999,83.80000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-tl)" />
+<polyline class="edge" data-from="D" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="883.838,83.80000000000001 931.838,83.80000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-tl)" />
+<g class="node" data-id="A"><rect x="40" y="40" width="162.733" height="87.60000000000001" rx="0" ry="0" fill="#d4edda" stroke="#28a745" stroke-width="0.75" /><text x="121.3665" y="83.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="121.3665" dy="-20.8">2020年</tspan><tspan x="121.3665" dy="16.900000000000002">📋 入职个体工商户</tspan><tspan x="121.3665" dy="16.900000000000002">未签劳动合同</tspan><tspan x="121.3665" dy="16.900000000000002">月工资5000元</tspan></text></g>
+<g class="node" data-id="B"><rect x="250.733" y="40" width="175.32999999999998" height="87.60000000000001" rx="0" ry="0" fill="#d4edda" stroke="#28a745" stroke-width="0.75" /><text x="338.398" y="83.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="338.398" dy="-20.8">2026年1月</tspan><tspan x="338.398" dy="16.900000000000002">🏥 检查出特殊疾病</tspan><tspan x="338.398" dy="16.900000000000002">住院手术</tspan><tspan x="338.398" dy="16.900000000000002">病休（医疗期起算）</tspan></text></g>
+<g class="node" data-id="C"><rect x="474.063" y="48.45" width="192.373" height="70.7" rx="0" ry="0" fill="#f8d7da" stroke="#dc3545" stroke-width="0.75" /><text x="570.2495" y="83.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="570.2495" dy="-12.350000000000001">2026年2月</tspan><tspan x="570.2495" dy="16.900000000000002">🚫 实际负责人微信辞退</tspan><tspan x="570.2495" dy="16.900000000000002">⚠ 医疗期内解除</tspan></text></g>
+<g class="node" data-id="D"><rect x="714.4359999999999" y="40" width="169.402" height="87.60000000000001" rx="0" ry="0" fill="#d1ecf1" stroke="#17a2b8" stroke-width="0.75" /><text x="799.137" y="83.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="799.137" dy="-20.8">2026年6月(当前)</tspan><tspan x="799.137" dy="16.900000000000002">⚖ 申请劳动仲裁</tspan><tspan x="799.137" dy="16.900000000000002">主张2N+医疗期工资</tspan><tspan x="799.137" dy="16.900000000000002">+医疗补助费</tspan></text></g>
+<g class="node" data-id="E"><rect x="931.838" y="48.45" width="148.654" height="70.7" rx="0" ry="0" fill="#fff3cd" stroke="#ffc107" stroke-width="0.75" /><text x="1006.165" y="83.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1006.165" dy="-12.350000000000001">2027年2月前</tspan><tspan x="1006.165" dy="16.900000000000002">⏰ 仲裁时效届满</tspan><tspan x="1006.165" dy="16.900000000000002">（解除后1年内）</tspan></text></g>
+</svg>
+<p style="text-align:center;font-size:12px;color:var(--text-muted);margin-top:8px;">图1：案件时间线（2020-2027）| 红色=违法解除节点 | 蓝色=程序节点 | 黄色=时效警示</p>
+</div>
+
+<!-- ============ 三、法律关系图 ============ -->
+<h2>三、法律关系图</h2>
+<div class="diagram-container">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1378.513 969.8000000000002" width="100%" height="auto" style="max-width:1378px;--bg:#ffffff;--fg:#1f2328;--line:#d1d9e0;--accent:#0969da;--muted:#59636e;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead-rl" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph"><rect x="45.154749999999964" y="193.2" width="148.05" height="147.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" /><rect x="45.154749999999964" y="193.2" width="148.05" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" /><text x="57.154749999999964" y="207.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">劳动者方</text></g>
+<g class="subgraph"><rect x="221.20474999999996" y="40" width="245.04749999999999" height="300.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" /><rect x="221.20474999999996" y="40" width="245.04749999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" /><text x="233.20474999999996" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">用人单位方</text></g>
+<g class="subgraph"><rect x="169.41525000000001" y="400.8" width="217.70399999999998" height="147.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" /><rect x="169.41525000000001" y="400.8" width="217.70399999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" /><text x="181.41525000000001" y="414.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">法律关系</text></g>
+<g class="subgraph"><rect x="40" y="608.4000000000001" width="482.83299999999997" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" /><rect x="40" y="608.4000000000001" width="482.83299999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" /><text x="52" y="622.4000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">争议行为</text></g>
+<g class="subgraph"><rect x="525.5633333333333" y="799.1000000000001" width="604.357" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" /><rect x="525.5633333333333" y="799.1000000000001" width="604.357" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" /><text x="537.5633333333333" y="813.1000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">仲裁请求</text></g>
+<g class="subgraph"><rect x="550.833" y="625.3000000000002" width="787.6799999999998" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" /><rect x="550.833" y="625.3000000000002" width="787.6799999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" /><text x="562.833" y="639.3000000000002" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">法律依据</text></g>
+<polyline class="edge" data-from="B" data-to="C" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="141.80083333333332,114.7 141.80083333333332,126.7 111.07499999999999,126.7 111.07499999999999,231" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="A" data-to="D" data-style="solid" points="119.17974999999996,324.8 119.17974999999996,384.8 278.26725,384.8 278.26725,444.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="B" data-to="D" data-style="solid" points="384.81724999999994,154.7 384.81724999999994,384.8 278.26725,384.8 278.26725,444.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<g class="node" data-id="A"><rect x="61.154749999999964" y="237.2" width="116.05" height="87.60000000000001" rx="0" ry="0" fill="#d4edda" stroke="#28a745" stroke-width="0.75" /><text x="119.17974999999996" y="281" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="119.17974999999996" dy="-20.8">劳动者</tspan><tspan x="119.17974999999996" dy="16.900000000000002">59周岁·男</tspan><tspan x="119.17974999999996" dy="16.900000000000002">2020年入职</tspan><tspan x="119.17974999999996" dy="16.900000000000002">月薪5000元</tspan></text></g>
+<g class="node" data-id="B"><rect x="319.38224999999994" y="84" width="130.87" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" /><text x="384.81724999999994" y="119.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="384.81724999999994" dy="-12.350000000000001">个体工商户</tspan><tspan x="384.81724999999994" dy="16.900000000000002">登记经营者</tspan><tspan x="384.81724999999994" dy="16.900000000000002">（已不管事）</tspan></text></g>
+<g class="node" data-id="C"><rect x="237.20474999999996" y="271" width="190.14999999999998" height="53.800000000000004" rx="0" ry="0" fill="#fff3cd" stroke="#ffc107" stroke-width="0.75" /><text x="332.2797499999999" y="297.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="332.2797499999999" dy="-3.9000000000000012">实际负责人</tspan><tspan x="332.2797499999999" dy="16.900000000000002">（登记经营者合伙人）</tspan></text></g>
+<g class="node" data-id="D"><rect x="185.41525000000001" y="444.8" width="185.70399999999998" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" /><text x="278.26725" y="488.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="278.26725" dy="-20.8">事实劳动关系</tspan><tspan x="278.26725" dy="16.900000000000002">（无书面合同）</tspan><tspan x="278.26725" dy="16.900000000000002">劳社部发〔2005〕12号</tspan><tspan x="278.26725" dy="16.900000000000002">三要素认定</tspan></text></g>
+<polyline class="edge" data-from="D" data-to="E" data-style="solid" points="278.26725,532.4 278.26725,596.625 115.1365,596.625 115.1365,660.8500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="D" data-to="F" data-style="solid" points="278.26725,532.4 278.26725,596.625 275.11799999999994,596.625 275.11799999999994,660.8500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="D" data-to="G" data-style="solid" points="278.26725,532.4 278.26725,596.625 441.39799999999997,596.625 441.39799999999997,660.8500000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="E" data-to="H" data-style="solid" points="115.1365,731.5500000000002 115.1365,787.3250000000002 824.7778333333332,787.3250000000002 824.7778333333332,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="E" data-to="I" data-style="solid" points="115.1365,731.5500000000002 115.1365,787.3250000000002 626.2643333333333,787.3250000000002 626.2643333333333,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="E" data-to="J" data-style="solid" points="115.1365,731.5500000000002 115.1365,787.3250000000002 1026.2553333333333,787.3250000000002 1026.2553333333333,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="K" data-to="H" data-style="solid" points="850.4179999999999,714.6500000000001 850.4179999999999,778.8750000000001 824.7778333333332,778.8750000000001 824.7778333333332,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="L" data-to="H" data-style="solid" points="1038.9279999999999,714.6500000000001 1038.9279999999999,778.8750000000001 824.7778333333332,778.8750000000001 824.7778333333332,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="M" data-to="I" data-style="solid" points="654.4979999999999,714.6500000000001 654.4979999999998,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<polyline class="edge" data-from="N" data-to="J" data-style="solid" points="1234.848,714.6500000000001 1234.848,781.1000000000001 1055.4769999999999,781.1000000000001 1055.4769999999999,843.1000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead-rl)" />
+<g class="edge-label" data-from="B" data-to="C" data-label="合伙/实际控制"><rect x="65.07499999999999" y="157.7" width="91.9" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" /><text x="111.02499999999999" y="172.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">合伙/实际控制</text></g>
+<g class="node" data-id="E"><rect x="56" y="660.8500000000001" width="118.273" height="70.7" rx="0" ry="0" fill="#f8d7da" stroke="#dc3545" stroke-width="0.75" /><text x="115.1365" y="696.2000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="115.1365" dy="-12.350000000000001">2026年2月</tspan><tspan x="115.1365" dy="16.900000000000002">微信辞退</tspan><tspan x="115.1365" dy="16.900000000000002">⚠ 医疗期内</tspan></text></g>
+<g class="node" data-id="F"><rect x="202.27299999999997" y="660.8500000000001" width="145.69" height="70.7" rx="0" ry="0" fill="#f8d7da" stroke="#dc3545" stroke-width="0.75" /><text x="275.11799999999994" y="696.2000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="275.11799999999994" dy="-12.350000000000001">未缴社保</tspan><tspan x="275.11799999999994" dy="16.900000000000002">劳动者自行缴纳</tspan><tspan x="275.11799999999994" dy="16.900000000000002">灵活就业</tspan></text></g>
+<g class="node" data-id="G"><rect x="375.96299999999997" y="660.8500000000001" width="130.87" height="53.800000000000004" rx="0" ry="0" fill="#fff3cd" stroke="#ffc107" stroke-width="0.75" /><text x="441.39799999999997" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="441.39799999999997" dy="-3.9000000000000012">未签劳动合同</tspan><tspan x="441.39799999999997" dy="16.900000000000002">2020年至今</tspan></text></g>
+<g class="node" data-id="H"><rect x="738.9653333333332" y="843.1000000000001" width="171.62499999999997" height="70.7" rx="0" ry="0" fill="#d1ecf1" stroke="#17a2b8" stroke-width="0.75" /><text x="824.7778333333332" y="878.4500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="824.7778333333332" dy="-12.350000000000001">① 违法解除赔偿金2N</tspan><tspan x="824.7778333333332" dy="16.900000000000002">≈60,000元</tspan><tspan x="824.7778333333332" dy="16.900000000000002">（6年×5000×2）</tspan></text></g>
+<g class="node" data-id="I"><rect x="541.5633333333333" y="843.1000000000001" width="169.402" height="53.800000000000004" rx="0" ry="0" fill="#d1ecf1" stroke="#17a2b8" stroke-width="0.75" /><text x="626.2643333333333" y="870.0000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="626.2643333333333" dy="-3.9000000000000012">② 医疗期工资</tspan><tspan x="626.2643333333333" dy="16.900000000000002">不低于最低工资80%</tspan></text></g>
+<g class="node" data-id="J"><rect x="938.5903333333332" y="843.1000000000001" width="175.32999999999998" height="53.800000000000004" rx="0" ry="0" fill="#d1ecf1" stroke="#17a2b8" stroke-width="0.75" /><text x="1026.2553333333333" y="870.0000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1026.2553333333333" dy="-3.9000000000000012">③ 医疗补助费</tspan><tspan x="1026.2553333333333" dy="16.900000000000002">需劳动能力鉴定前提</tspan></text></g>
+<g class="node" data-id="K"><rect x="770.1629999999999" y="660.8500000000001" width="160.51" height="53.800000000000004" rx="0" ry="0" fill="#e8daef" stroke="#8e44ad" stroke-width="0.75" /><text x="850.4179999999999" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="850.4179999999999" dy="-3.9000000000000012">劳动合同法第42条</tspan><tspan x="850.4179999999999" dy="16.900000000000002">医疗期保护</tspan></text></g>
+<g class="node" data-id="L"><rect x="958.6729999999999" y="660.8500000000001" width="160.51" height="53.800000000000004" rx="0" ry="0" fill="#e8daef" stroke="#8e44ad" stroke-width="0.75" /><text x="1038.9279999999999" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1038.9279999999999" dy="-3.9000000000000012">劳动合同法第87条</tspan><tspan x="1038.9279999999999" dy="16.900000000000002">违法解除=2N</tspan></text></g>
+<g class="node" data-id="M"><rect x="566.833" y="660.8500000000001" width="175.32999999999998" height="53.800000000000004" rx="0" ry="0" fill="#e8daef" stroke="#8e44ad" stroke-width="0.75" /><text x="654.4979999999999" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="654.4979999999999" dy="-3.9000000000000012">江苏省工资支付条例</tspan><tspan x="654.4979999999999" dy="16.900000000000002">第27条+第32条</tspan></text></g>
+<g class="node" data-id="N"><rect x="1147.183" y="660.8500000000001" width="175.32999999999998" height="53.800000000000004" rx="0" ry="0" fill="#e8daef" stroke="#8e44ad" stroke-width="0.75" /><text x="1234.848" y="687.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="1234.848" dy="-3.9000000000000012">江苏省劳动合同条例</tspan><tspan x="1234.848" dy="16.900000000000002">第34条 医疗补助费</tspan></text></g>
+</svg>
+<p style="text-align:center;font-size:12px;color:var(--text-muted);margin-top:8px;">图2：法律关系及请求权基础图</p>
+</div>
+
+<!-- ============ 四、适用法律法规汇总 ============ -->
+<h2>四、适用法律法规汇总</h2>
+
+<h3>🔴 法律</h3>
+<table>
+  <tr><th>法规</th><th>条款</th><th>核心内容</th><th>来源</th></tr>
+  <tr><td>《劳动合同法》(2012修正)</td><td>第42条第(三)项</td><td>患病或非因工负伤在医疗期内，不得依第40、41条解除</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>《劳动合同法》(2012修正)</td><td>第47条</td><td>经济补偿=工作年限×月工资</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>《劳动合同法》(2012修正)</td><td>第87条</td><td>违法解除→经济补偿标准二倍赔偿金</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>《劳动争议调解仲裁法》</td><td>第27条</td><td>仲裁时效1年；劳动关系终止的自终止之日起1年内</td><td><span class="source-label">[法条原文]</span></td></tr>
+</table>
+
+<h3>🟠 行政法规/部门规章</h3>
+<table>
+  <tr><th>法规</th><th>条款</th><th>核心内容</th><th>来源</th></tr>
+  <tr><td>《劳动合同法实施条例》</td><td>第25条</td><td>赔偿金与补偿金不兼得；赔偿金年限自用工之日起算</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>劳部发[1994]479号</td><td>第3条</td><td>医疗期3-24个月（按实际+本单位工作年限）</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>劳部发[1995]236号</td><td>第2条</td><td>特殊疾病24个月内未痊愈可延长医疗期</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>劳部发[1995]309号</td><td>第59条</td><td>病假工资不低于最低工资80%</td><td><span class="source-label">[MCP检索：元典]</span></td></tr>
+</table>
+
+<h3>🟡 江苏省地方法规</h3>
+<table>
+  <tr><th>法规</th><th>条款</th><th>核心内容</th><th>来源</th></tr>
+  <tr><td>《江苏省工资支付条例》(2026修正)</td><td>第27条</td><td>病假工资不低于最低工资80%</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>《江苏省工资支付条例》(2026修正)</td><td>第32条</td><td>按最低工资80%支付时须同时承担个人社保费</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>《江苏省劳动合同条例》(2013修订)</td><td>第34条</td><td>医疗补助费：劳动能力鉴定为前提；不低于6个月工资；重病+50%、绝症+100%</td><td><span class="source-label">[法条原文]</span></td></tr>
+  <tr><td>苏劳仲委[2007]6号</td><td>第3条</td><td>江苏：特殊疾病医疗期至少24个月</td><td><span class="source-label">[本地知识库：江苏省劳动纠纷实务入门]</span></td></tr>
+</table>
+
+<!-- ============ 五、相关类案汇总 ============ -->
+<h2>五、相关类案汇总</h2>
+
+<div class="case-card">
+<h4>⭐⭐⭐⭐⭐ (2025)苏04民终5267号 — 常州市中级人民法院</h4>
+<p><strong>裁判要旨：</strong>劳动者实际工作年限超10年+本单位5-10年→医疗期9个月。公司在医疗期内单方解除→违法解除，应支付赔偿金。</p>
+<p><strong>与本案异同：</strong>✅ 同在江苏 ✅ 医疗期内解除=违法解除 ⚠ 非个体工商户</p>
+<p><span class="source-label">[裁判文书] [MCP检索：元典]</span></p>
+</div>
+
+<div class="case-card">
+<h4>⭐⭐⭐⭐⭐ (2024)苏0583民初6252号 — 昆山市人民法院</h4>
+<p><strong>裁判要旨：</strong>医疗期内解除=违法解除。赔偿金90,432.5元+医疗补助费21,703.8元（6个月工资）。<strong>即使违法解除，也需支付医疗补助费。</strong></p>
+<p><strong>与本案异同：</strong>✅ 同在江苏（苏州）✅ 违法解除下支持医疗补助费 ⚠ 劳动者有劳动合同</p>
+<p><span class="source-label">[裁判文书] [MCP检索：元典]</span></p>
+</div>
+
+<div class="case-card">
+<h4>⭐⭐⭐⭐⭐ (2022)苏13民终3534号 — 宿迁市中级人民法院</h4>
+<p><strong>裁判要旨：</strong>特殊疾病（乳腺癌）→医疗期可延长至24个月；赔偿金应以<strong>正常工资</strong>为计算基数（非病假工资）；解除后不再支付后续疾病救济费。</p>
+<p><strong>与本案异同：</strong>✅ 同在江苏 ✅ 特殊疾病24个月 ✅ 赔偿金基数问题</p>
+<p><span class="source-label">[裁判文书] [MCP检索：元典]</span></p>
+</div>
+
+<div class="case-card">
+<h4>⭐⭐⭐⭐ (2018)苏01民终2741号 — 南京市中级人民法院</h4>
+<p><strong>裁判要旨：</strong>劳动者通过微信请假并提供病假证明，未获批准责任不在劳动者→不能认定旷工→违法解除。</p>
+<p><strong>与本案异同：</strong>✅ 同在江苏 ✅ 微信与病假沟通</p>
+<p><span class="source-label">[裁判文书] [MCP检索：元典]</span></p>
+</div>
+
+<div class="case-card">
+<h4>⭐⭐⭐⭐ (2024)苏04民终4044号 — 常州市中级人民法院</h4>
+<p><strong>裁判要旨：</strong>经劳动能力鉴定完全丧失劳动能力→医疗补助费+重病增加50%（即9个月工资）；重病vs绝症属法院自由裁量。</p>
+<p><strong>与本案异同：</strong>✅ 同在江苏 ✅ 医疗补助费计算方式 ⚠ 医疗期满解除（非期内）</p>
+<p><span class="source-label">[裁判文书] [MCP检索：元典]</span></p>
+</div>
+
+<div class="case-card">
+<h4>⭐⭐⭐⭐ (2025)青民申676号 — 青海省高级人民法院（再审）</h4>
+<p><strong>裁判要旨：</strong>医疗期内解除→违法解除。应支付：病假工资+医疗补助费+经济赔偿金（2N）。用人单位对员工健康状况负有合理关注义务。</p>
+<p><strong>与本案异同：</strong>✅ 三项请求并行支持 ⚠ 非江苏案例</p>
+<p><span class="source-label">[人民法院案例库] [MCP检索：元典]</span></p>
+</div>
+
+<!-- ============ 六、争议焦点分析 ============ -->
+<h2>六、争议焦点深度分析</h2>
+
+<h3>焦点一：微信辞退是否构成违法解除？（⭐⭐⭐⭐⭐ 核心争议）</h3>
+
+<h4>三段论涵摄</h4>
+<table>
+  <tr><th style="width:8%">层次</th><th>内容</th><th style="width:8%">结论</th></tr>
+  <tr><td><strong>大前提</strong></td><td>《劳动合同法》第42条第(三)项：患病在医疗期内，不得依第40/41条解除；第87条：违法解除→二倍赔偿金</td><td>—</td></tr>
+  <tr><td><strong>小前提</strong></td><td>①劳动者2026年1月确诊特殊疾病住院手术→医疗期起算；②2026年2月被微信辞退→发生于医疗期内（仅经过约1个月）；③单位未主张且未举证第39条过失事由</td><td>—</td></tr>
+  <tr><td><strong>结论</strong></td><td colspan="2"><span class="tag tag-red">违法解除劳动合同成立</span></td></tr>
+</table>
+
+<h4>原告方举证要点</h4>
+<ul>
+  <li>🔑 微信辞退聊天记录截图（保留原始载体）</li>
+  <li>🔑 疾病诊断证明+住院记录（证明医疗期起算）</li>
+  <li>工资发放记录（证明劳动关系存续）</li>
+</ul>
+
+<h4>被告方可能抗辩及反驳</h4>
+<ul>
+  <li><strong>抗辩一：</strong>实际负责人个人行为，不代表单位 → <strong>反驳：</strong>实际负责人长期管理单位，构成表见代理</li>
+  <li><strong>抗辩二：</strong>劳动者未履行请假手续→旷工 → <strong>反驳：</strong>住院手术属客观不能；类案(2018)苏01民终2741号支持</li>
+  <li><strong>抗辩三：</strong>只是"协商"而非"辞退" → <strong>反驳：</strong>需看微信具体措辞</li>
+</ul>
+
+<p><strong>论证强度：强</strong> — 法条明确+5个江苏类案一致+举证责任倒置（单位须证明解除合法）</p>
+
+<hr class="page-sep">
+
+<h3>焦点二：医疗期长度及医疗期工资标准</h3>
+
+<h4>医疗期长度</h4>
+<table>
+  <tr><th>情形</th><th>总工龄</th><th>本单位年限</th><th>普通医疗期</th><th>特殊疾病（江苏口径）</th></tr>
+  <tr><td>A</td><td>&lt;10年</td><td>6年（≥5年）</td><td>6个月</td><td><strong>24个月</strong></td></tr>
+  <tr><td>B</td><td>≥10年</td><td>6年（5≤T&lt;10）</td><td>9个月</td><td><strong>24个月</strong></td></tr>
+</table>
+<p>本案2026年1月病休→2026年2月解除时仅经过约<strong>1个月</strong>，<span class="green">无论哪种情形均在医疗期内</span> ✅</p>
+
+<h4>医疗期工资计算</h4>
+<div class="calc">
+医疗期月工资 = max(单位规定, 合同约定, 最低工资×80%)<br>
+              ≈ 2,490 × 80% ≈ 1,992元/月<br>
+应得总额（2026年1月至解除日，约1.5个月）≈ <strong>2,988元</strong>
+</div>
+<p><span class="source-label">[需核实：江苏省2026年一类地区最低工资标准，参考2025年约2,490元/月]</span></p>
+
+<p><strong>论证强度：强</strong></p>
+
+<h3>焦点三：2N赔偿金计算</h3>
+
+<div class="calc">
+工作年限 = <strong>6年</strong>（2020年—2026年2月）<br>
+月工资基数 = <strong>5,000元</strong>（正常工资标准，非病假工资）<br>
+N（经济补偿）= 5,000 × 6 = <strong>30,000元</strong><br>
+2N（赔偿金）= 30,000 × 2 = <strong>60,000元</strong><br>
+<span style="color:var(--text-muted)">// 类案(2022)苏13民终3534号：基数应为正常工资，否则削弱惩罚作用</span><br>
+<span style="color:var(--text-muted)">// 实施条例第25条：赔偿金与补偿金不兼得，年限自用工之日起算</span>
+</div>
+
+<p><strong>论证强度：强</strong></p>
+
+<h3>焦点四：医疗补助费 — 本案最具争议的请求项 ⚠️</h3>
+
+<div class="warn-box">
+<h4>双轴分析</h4>
+<table>
+  <tr><th>支持因素</th><th>不支持因素</th></tr>
+  <tr><td>✅ 昆山法院(2024)苏0583民初6252号：<strong>违法解除下也支持并行支付</strong></td><td>❌ 江苏明确以<strong>劳动能力鉴定为前提</strong> [本地知识库]</td></tr>
+  <tr><td>✅ 青海高院(2025)青民申676号：一并支持</td><td>❌ 法条文义：适用于"医疗期满"解除（非期内）</td></tr>
+  <tr><td>✅ 体现对患病劳动者的特殊保护</td><td>❌ 2N赔偿金已具惩罚性，再叠加可能过度</td></tr>
+</table>
+
+<h4>金额预估</h4>
+<div class="calc">
+如获支持（假设重病，鉴定为部分丧失劳动能力）：<br>
+基础医疗补助费 = 5,000 × 6 = <strong>30,000元</strong><br>
+重病增加50% = 30,000 × 50% = <strong>15,000元</strong><br>
+合计 = <strong>45,000元</strong>（9个月工资）
+</div>
+
+<p><strong>建议：</strong>①仲裁阶段应当主张；②尽快进行劳动能力鉴定（江苏适用的前提条件）；③如仲裁不支持，引类案(2024)苏0583民初6252号向法院起诉</p>
+</div>
+
+<p><strong>论证强度：中弱</strong> — 法律规则不够明确，地方口径存在张力</p>
+
+<h3>焦点五：未签劳动合同及未缴社保</h3>
+
+<table>
+  <tr><th>问题</th><th>分析</th><th>结论</th></tr>
+  <tr><td>未签合同二倍工资</td><td>2020年入职→二倍工资期间至2021年；仲裁时效1年→2021年已届满</td><td><span class="tag tag-red">时效已过，无法主张</span></td></tr>
+  <tr><td>未缴社保</td><td>可向人社部门投诉补缴；主张医疗费差额损失需证明因果关系</td><td><span class="tag tag-yellow">路径有限</span></td></tr>
+</table>
+
+<!-- ============ 七、证据分析 ============ -->
+<h2>七、证据分析</h2>
+
+<h3>证据清单</h3>
+<table>
+  <tr><th>证据名称</th><th>证明对象</th><th>证明力</th><th>举证责任</th></tr>
+  <tr><td>微信辞退聊天记录</td><td>解除事实+日期+方式</td><td>⭐⭐⭐⭐ 强</td><td>劳动者</td></tr>
+  <tr><td>疾病诊断证明</td><td>患病事实+医疗期起算</td><td>⭐⭐⭐⭐⭐ 极强</td><td>劳动者</td></tr>
+  <tr><td>住院/手术记录</td><td>医疗期存续</td><td>⭐⭐⭐⭐⭐ 极强</td><td>劳动者</td></tr>
+  <tr><td>工资银行流水</td><td>劳动关系+工资标准+年限</td><td>⭐⭐⭐⭐⭐ 极强</td><td>劳动者</td></tr>
+  <tr><td>工商登记信息</td><td>被申请人主体</td><td>⭐⭐⭐⭐ 强</td><td>劳动者</td></tr>
+  <tr><td>灵活就业社保记录</td><td>单位未缴社保</td><td>⭐⭐⭐ 中</td><td>劳动者</td></tr>
+</table>
+
+<h3>举证责任分配（关键有利因素）</h3>
+<div class="summary-box">
+<p>⚠ <strong>解除合法性由用人单位承担举证责任。</strong>单位须证明微信辞退有合法依据（如严重违纪等第39条事由），否则直接推定为违法解除。这是本案劳动者最大的程序优势。</p>
+</div>
+
+<h3>待补充证据</h3>
+<ol>
+  <li><strong>劳动能力鉴定结论</strong> — 影响医疗补助费主张的关键前提</li>
+  <li><strong>个体工商户工商登记信息</strong> — 国家企业信用信息公示系统查询</li>
+  <li><strong>完整微信聊天记录</strong> — 需包含辞退前后完整对话</li>
+  <li><strong>医院治疗费用清单</strong> — 如主张未缴社保导致的医疗费差额损失</li>
+</ol>
+
+<!-- ============ 八、裁判预测 ============ -->
+<h2>八、裁判预测</h2>
+
+<table>
+  <tr><th>争议焦点</th><th>倾向性结论</th><th>置信度</th></tr>
+  <tr><td>微信辞退=违法解除？</td><td><span class="tag tag-green">✅ 违法解除成立</span></td><td><strong>高</strong></td></tr>
+  <tr><td>医疗期长度</td><td>特殊疾病≥24个月</td><td><strong>高</strong></td></tr>
+  <tr><td>2N赔偿金</td><td>约<strong>60,000元</strong></td><td><strong>高</strong></td></tr>
+  <tr><td>医疗期工资</td><td>约<strong>3,000元</strong></td><td><strong>高</strong></td></tr>
+  <tr><td>医疗补助费</td><td>0 ~ 45,000元</td><td><strong>中低</strong></td></tr>
+  <tr><td>未签合同二倍工资</td><td><span class="tag tag-red">❌ 时效已过</span></td><td><strong>高</strong></td></tr>
+</table>
+
+<h3>整体预测</h3>
+<div class="summary-box">
+<p style="font-size:18px;"><strong>预测支持金额区间：63,000 ~ 93,000元</strong></p>
+<p>核心变量：①微信记录完整性（措辞是否明确"辞退"）②特殊疾病诊断明确性 ③劳动能力鉴定结论 ④仲裁庭对类案(2024)苏0583民初6252号（违法解除下并行医疗补助费）的采纳程度</p>
+</div>
+
+<!-- ============ 九、诉讼策略建议 ============ -->
+<h2>九、诉讼策略建议</h2>
+
+<h3>程序策略</h3>
+<table>
+  <tr><th>策略</th><th>建议</th><th>理由</th></tr>
+  <tr><td>证据保全</td><td><span class="tag tag-red">🔴 立即行动</span></td><td>微信记录应<strong>立即截图+录屏+公证</strong>保全</td></tr>
+  <tr><td>财产保全</td><td>视情况申请</td><td>个体工商户财产可能与个人混同，有转移风险</td></tr>
+  <tr><td>先予执行</td><td>可尝试申请</td><td>医疗期工资属追索劳动报酬，符合条件</td></tr>
+</table>
+
+<h3>调解/和解策略</h3>
+<table>
+  <tr><th>策略</th><th>金额</th><th>说明</th></tr>
+  <tr><td><strong>底线</strong></td><td>60,000元</td><td>2N赔偿金是法定最低保障</td></tr>
+  <tr><td><strong>合理区间</strong></td><td>65,000 ~ 80,000元</td><td>含医疗期工资+部分补助费</td></tr>
+  <tr><td><strong>理想结果</strong></td><td>85,000 ~ 93,000元</td><td>全部请求获支持</td></tr>
+</table>
+<p>⚠ <strong>注意：</strong>个体工商户执行难度较大，适度让步换取快速到账值得考虑。</p>
+
+<!-- ============ 十、风险总览 ============ -->
+<h2>十、风险总览</h2>
+
+<table>
+  <tr><th>#</th><th>风险描述</th><th>法律风险</th><th>概率</th><th>敞口</th><th>紧迫性</th></tr>
+  <tr><td>1</td><td>微信记录不足以证明"辞退"</td><td><span class="tag tag-yellow">🟡 中</span></td><td>低</td><td>2N请求被驳回</td><td>立即</td></tr>
+  <tr><td>2</td><td>医疗补助费因无劳动能力鉴定被驳回</td><td><span class="tag tag-yellow">🟡 中</span></td><td>中</td><td>3~4.5万元</td><td>近期</td></tr>
+  <tr><td>3</td><td>个体工商户无财产可执行</td><td><span class="tag tag-red">🔴 高</span></td><td>中</td><td>胜诉无法执行</td><td>持续观察</td></tr>
+  <tr><td>4</td><td>单位主张劳动者旷工（未请假）</td><td><span class="tag tag-yellow">🟡 中</span></td><td>低</td><td>影响解除定性</td><td>近期</td></tr>
+</table>
+
+<!-- ============ 十一、二阶问题 ============ -->
+<h2>十一、二阶问题</h2>
+
+<div class="warn-box">
+<h4>《超龄劳动者基本权益保障暂行规定》即将施行的影响</h4>
+<p>该规定（人社部等5部门第56号令）将于<strong>2026年7月1日</strong>施行，系我国首部明确超龄劳动者权益的专门规章。核心变化：</p>
+<ul>
+  <li>创设"用工协议"概念，超龄用工纳入劳动法保护框架</li>
+  <li>强制工伤保险参保（第15条）</li>
+  <li>劳动报酬不低于最低工资（第11条）</li>
+  <li>四类争议先仲裁后诉讼（第20条）</li>
+</ul>
+<p>本案劳动者59岁<strong>尚未达到法定退休年龄</strong>（60岁），暂不适用新规。但仲裁/诉讼如在7月1日后仍在进行，新规可能通过影响裁审口径间接产生影响力 <span class="source-label">[需审查]</span></p>
+</div>
+
+<div class="risk-box">
+<h4>昆山法院裁判趋势：违法解除下并行支持医疗补助费</h4>
+<p>(2024)苏0583民初6252号裁判明确指出——<strong>即便违法解除，用人单位也需支付医疗补助费。</strong>这一裁判与《江苏省劳动合同条例》第34条文义（适用于"医疗期满"解除）存在张力。如果该裁判代表了江苏司法实践的新趋势，本案医疗补助费主张的胜算将大幅提高。建议在仲裁/诉讼中重点引用此案。 <span class="source-label">[需审查]</span></p>
+</div>
+
+<!-- ============ 十二、决策树 ============ -->
+<hr>
+<div class="decision-tree">
+<h3>📋 下一步？选择一个选项：</h3>
+<ol>
+  <li><strong>起草</strong> — 我将产出劳动仲裁申请书初稿、证据清单、代理意见供审查</li>
+  <li><strong>上报</strong> — 起草上报说明发送至审批人，含关键事实、风险及需做的决策</li>
+  <li><strong>补充事实</strong> — 列出需确认事项（诊断证明、微信记录、劳动能力鉴定等），草拟问题发至当事人</li>
+  <li><strong>监控等待</strong> — 添加至追踪器，注明等待原因及重新审视时间</li>
+  <li><strong>其他</strong> — 告诉我你打算如何处理</li>
+</ol>
+</div>
+
+<hr>
+<p style="text-align:center;color:var(--text-muted);font-size:12px;margin-top:40px;">
+© 2026 法律分析报告 | 本报告为AI辅助生成的法律分析草稿，供执业法律专业人员审阅使用<br>
+最终判断与责任由执业人员承担 | 生成时间：2026-06-29
+</p>
+
+</body>
+</html>
