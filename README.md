@@ -24,7 +24,7 @@
 
 <!-- 上传到 GitHub 后，将 HTML 报告的在线预览地址放在下面 -->
 
-- [江苏劳动争议案法律分析报告](#)（待上传）
+- [江苏劳动争议案法律分析报告](https://github.com/lizhongzhen11/legal/tree/main/example)（下载里面的html并用浏览器打开即可预览，如需PDF版本，可通过浏览器自带的打印菜单，选择另存为PDF即可）
 
 ---
 
