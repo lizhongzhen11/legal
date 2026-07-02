@@ -427,14 +427,28 @@ HTML生成后，执行以下验证：
 ✅ 报告已生成：~/Desktop/{文件名}
 ```
 
-**HTML 打印样式强制规则**：生成的 HTML 必须在 `<style>` 中加入以下规则，确保浏览器另存为 PDF 时保留背景色和完整样式，且章节之间不产生多余空白：
+**HTML 打印样式强制规则**：生成的 HTML 必须在 `<style>` 中加入以下规则，确保浏览器另存为 PDF 时保留背景色和完整样式，且章节之间不产生多余空白。
+
+**核心原理**：浏览器的 `@page` 边距区域不受 HTML 背景色控制，始终为白色。因此必须将 `@page margin` 设为 `0`，消去白色边框，再用 body 的 padding 作为视觉边距（padding 区域会继承 body 背景色）。
 
 ```css
+/* === 页面级规则：消除打印白边 === */
+@page {
+  margin: 0;
+}
+
 @media print {
+  /* 关键：打印时背景色必须被渲染 */
   html, body {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
+    /* 去掉 @page margin 后，用 padding 替代视觉边距——padding 有背景色 */
+    margin: 0;
+    padding: 14mm 16mm;
+    /* 确保最小高度覆盖整页 */
+    min-height: 100vh;
   }
+
   /* 禁止章节强制分页——消除章节间多余空白 */
   h1, h2, h3, h4, h5, h6,
   section, article, div.chapter, div.section {
@@ -467,6 +481,11 @@ HTML生成后，执行以下验证：
 - `break-before: page`
 - `break-after: page`
 - 如Kami模板自带这些规则，**必须删除或覆盖为 `auto`**
+
+⛔ **PDF背景色一致性检查**（生成 HTML 后必须验证）：
+1. Kami 模板默认使用 `@page { margin: 14mm 16mm; }`，这会生成白色边距——**必须覆盖为 `margin: 0`**
+2. Kami 可能自带 `@page { background: #f5f4ed; }`，但浏览器打印引擎不渲染 @page 边距区域的背景，这条规则无效——**白边问题只能通过 `@page { margin: 0 }` + body padding 解决**
+3. 如另存 PDF 后仍见白边，检查 HTML 中是否残留 Kami 原始的 `@page { margin: ... }` 规则——**用更具体的 `@page { margin: 0 }` 覆盖之**
 
 ---
 
